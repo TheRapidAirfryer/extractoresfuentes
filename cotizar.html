@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solicitar cotización | Fábrica de Extractores Fuentes</title>
+  <meta name="description" content="Solicite una cotización de extractores, ductos o campanas en menos de 2 minutos.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body data-page="cotizar" data-wa="Hola, quiero solicitar una cotización.">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Inicio</a> / Cotizar</div>
+        <h1>Solicite su cotización</h1>
+        <p class="lead">Tres pasos, menos de dos minutos. Le respondemos en horario hábil.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container form-wrap">
+        <div class="form-card">
+          <div class="progress" aria-hidden="true"><span></span><span></span><span></span></div>
+          <form id="cotizacion" novalidate>
+            <div class="form-step">
+              <h2 style="font-size:1.5rem">1. ¿Qué necesita?</h2>
+              <div class="options">
+                <div class="option"><input type="radio" id="n1" name="necesidad" value="Extractor nuevo" required><label for="n1">Extractor nuevo<small>Eólico, de pared, techo o blower</small></label></div>
+                <div class="option"><input type="radio" id="n2" name="necesidad" value="Ductos o chimeneas"><label for="n2">Ductos o chimeneas<small>Diseño, fabricación y montaje</small></label></div>
+                <div class="option"><input type="radio" id="n3" name="necesidad" value="Cocina industrial"><label for="n3">Cocina industrial<small>Campanas y equipo inoxidable</small></label></div>
+                <div class="option"><input type="radio" id="n4" name="necesidad" value="Reparación o mantenimiento"><label for="n4">Reparación o mantenimiento<small>Equipos existentes</small></label></div>
+                <div class="option"><input type="radio" id="n5" name="necesidad" value="Mecanizaciones"><label for="n5">Mecanizaciones<small>Piezas especiales</small></label></div>
+                <div class="option"><input type="radio" id="n6" name="necesidad" value="No estoy seguro"><label for="n6">No estoy seguro<small>Quiero asesoría</small></label></div>
+              </div>
+              <div class="form-nav"><span></span><button type="button" class="btn btn--rojo" data-next>Continuar</button></div>
+            </div>
+            <div class="form-step">
+              <h2 style="font-size:1.5rem">2. Cuéntenos de su proyecto</h2>
+              <div class="field">
+                <label for="sector">Sector</label>
+                <select id="sector" name="sector">
+                  <option>Industria</option><option>Hotel</option><option>Restaurante o panadería</option><option>Construcción</option><option>Residencial</option><option>Otro</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="detalle">Descripción, medidas o cantidad</label>
+                <textarea id="detalle" name="detalle" rows="4" placeholder="Ej.: bodega de 600 m², techo de lámina, mucho calor por la tarde"></textarea>
+              </div>
+              <div class="field">
+                <label for="fotos">Fotos o planos (opcional)</label>
+                <input id="fotos" name="fotos" type="file" accept="image/*,.pdf" multiple>
+              </div>
+              <div class="field">
+                <label for="ciudad">Ciudad / país</label>
+                <input id="ciudad" name="ciudad" placeholder="San Pedro Sula, Honduras">
+              </div>
+              <div class="form-nav"><button type="button" class="btn btn--linea" data-prev>Atrás</button><button type="button" class="btn btn--rojo" data-next>Continuar</button></div>
+            </div>
+            <div class="form-step">
+              <h2 style="font-size:1.5rem">3. ¿Cómo le contactamos?</h2>
+              <div class="field"><label for="nombre">Nombre completo</label><input id="nombre" name="nombre" required autocomplete="name"></div>
+              <div class="field"><label for="empresa">Empresa (opcional)</label><input id="empresa" name="empresa" autocomplete="organization"></div>
+              <div class="field"><label for="telefono">Teléfono / WhatsApp</label><input id="telefono" name="telefono" type="tel" required autocomplete="tel"></div>
+              <div class="field"><label for="correo">Correo electrónico</label><input id="correo" name="correo" type="email" autocomplete="email"></div>
+              <div class="form-nav"><button type="button" class="btn btn--linea" data-prev>Atrás</button><button type="submit" class="btn btn--rojo">Enviar solicitud</button></div>
+            </div>
+          </form>
+        </div>
+        <aside class="side-box">
+          <h3>¿Prefiere hablar directamente?</h3>
+          <p>Escríbanos por WhatsApp o llámenos. Un asesor le atiende de lunes a sábado.</p>
+          <p><a class="btn btn--wa" data-wa="Hola, quiero solicitar una cotización." target="_blank" rel="noopener" data-icon="wa"> WhatsApp</a></p>
+          <p><a href="tel:+50496392653"><strong>+504 9639-2653</strong></a></p>
+          <h3 style="margin-top:24px">Qué incluye la cotización</h3>
+          <ul>
+            <li>Recomendación del equipo adecuado</li>
+            <li>Precio de fabricación e instalación</li>
+            <li>Tiempo estimado de entrega</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>
