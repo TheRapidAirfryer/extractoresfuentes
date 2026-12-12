@@ -198,12 +198,12 @@ function renderProduct() {
       <p class="lead">${p.desc} Fabricado en nuestra planta de San Pedro Sula, a la medida de su proyecto.</p>
       <div class="chips-static">${p.sectores.map((s) => `<span class="tag">${s}</span>`).join("")}</div>
       <table class="specs">
-        <tr><th>Materiales</th><td class="placeholder">Acero inoxidable / lámina galvanizada / aluminio [confirmar]</td></tr>
-        <tr><th>Medidas disponibles</th><td class="placeholder">[Diámetros o dimensiones estándar] · a la medida</td></tr>
-        <tr><th>Accionamiento</th><td class="placeholder">[Eólico / motor eléctrico, potencia]</td></tr>
-        <tr><th>Caudal de aire</th><td class="placeholder">[m³/h o CFM]</td></tr>
+        <tr><th>Materiales</th><td>Acero inoxidable, lámina galvanizada o aluminio, según el modelo</td></tr>
+        <tr><th>Medidas disponibles</th><td>Medidas estándar y fabricación a la medida</td></tr>
+        <tr><th>Accionamiento</th><td>Eólico o con motor eléctrico, según la aplicación</td></tr>
+        <tr><th>Caudal de aire</th><td>Se calcula según el área y el uso del espacio</td></tr>
         <tr><th>Instalación</th><td>Honduras y Centroamérica, con personal técnico propio</td></tr>
-        <tr><th>Garantía</th><td class="placeholder">[Plazo de garantía]</td></tr>
+        <tr><th>Garantía</th><td>Consulte las condiciones con un asesor</td></tr>
       </table>
       <div class="product-actions">
         <a class="btn btn--wa" href="${waLink(msg)}" target="_blank" rel="noopener">${ICON.wa} Cotizar por WhatsApp</a>

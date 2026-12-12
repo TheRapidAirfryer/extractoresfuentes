@@ -25,6 +25,6 @@ Los datos de productos, teléfonos y textos compartidos están en `assets/app.js
 ## Notas del prototipo
 
 - Las fotos se cargan desde el sitio actual (`extractoresfuentes.com/wp-content/uploads/…`). En el sitio final se reemplazarán por fotos profesionales optimizadas.
-- Los elementos con borde punteado amarillo son **datos por confirmar con el cliente** (cifras, especificaciones, testimonios, logos, hitos).
+- Los textos entre corchetes, como `[Nombre]` o `[Año]`, son **datos por confirmar con el cliente** (testimonios, logos, hitos). En el código llevan la clase `placeholder`.
 - El sitio tiene `noindex` para que Google no lo indexe mientras es una propuesta.
 - El formulario de cotización no envía correos todavía; al final ofrece enviar el resumen por WhatsApp.
