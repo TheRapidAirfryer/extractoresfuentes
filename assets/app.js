@@ -4,7 +4,6 @@
 const SITE = {
   tel: "+504 9639-2653",
   telHref: "tel:+50496392653",
-  telOficina: "+504 2551-3826 / 2551-3382",
   wa: "50496392653",
   email: "ventas@extractoresfuentes.com",
   direccion: "Boulevard del Norte, salida a Puerto Cortés, Col. Los Álamos, contiguo al puente Río Blanco, San Pedro Sula, Honduras",
@@ -75,7 +74,7 @@ function renderHeader() {
   document.getElementById("site-header").innerHTML = `
     <div class="topbar"><div class="container">
       <span>${SITE.horario}</span>
-      <span><a href="mailto:${SITE.email}">${SITE.email}</a> · Planta: ${SITE.telOficina}</span>
+      <span><a href="mailto:${SITE.email}">${SITE.email}</a> · <a href="${SITE.telHref}">${SITE.tel}</a></span>
     </div></div>
     <header class="header"><div class="container">
       <a class="logo" href="index.html" aria-label="Inicio"><img src="${SITE.logo}" alt="Fábrica de Extractores Fuentes" width="139" height="52"></a>
@@ -115,7 +114,6 @@ function renderFooter() {
         </ul></div>
         <div><h4>Contacto</h4><ul>
           <li><a href="${SITE.telHref}">${SITE.tel}</a></li>
-          <li>Planta: ${SITE.telOficina}</li>
           <li><a href="mailto:${SITE.email}">${SITE.email}</a></li>
           <li>${SITE.direccion}</li>
           <li>${[["Facebook", SITE.facebook], ["Instagram", SITE.instagram], ["TikTok", SITE.tiktok]].filter(([, u]) => u).map(([n, u]) => `<a href="${u}" rel="noopener" target="_blank">${n}</a>`).join(" · ")}</li>
