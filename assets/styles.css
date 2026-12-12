@@ -97,6 +97,7 @@ p { margin: 0 0 1em; }
 .hero {
   position: relative; overflow: hidden; color: #fff;
   background:
+    linear-gradient(0deg, rgba(15,31,74,.97) 0%, rgba(15,31,74,0) 35%),
     linear-gradient(110deg, rgba(15,31,74,.96) 0%, rgba(15,31,74,.86) 45%, rgba(15,31,74,.35) 100%),
     var(--hero-img, none) right center/cover no-repeat,
     var(--azul-900);
