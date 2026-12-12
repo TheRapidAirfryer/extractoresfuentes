@@ -252,6 +252,13 @@ p { margin: 0 0 1em; }
 .timeline div::before { content: ""; position: absolute; left: -37px; top: 6px; width: 15px; height: 15px; border-radius: 50%; background: var(--rojo); }
 .timeline strong { color: var(--azul); }
 
+/* Molino animado (Nosotros) */
+.molino-wrap {
+  border-radius: 20px; background: linear-gradient(180deg, var(--azul-050) 0%, #fff 100%);
+  display: grid; place-items: center; padding: 32px 20px 0; overflow: hidden;
+}
+.molino-wrap img { width: min(100%, 320px); height: auto; }
+
 /* Footer */
 .footer { background: var(--acero-900); color: #aab2c4; padding: 64px 0 28px; font-size: .95rem; }
 .footer a { color: #dfe4ee; }
