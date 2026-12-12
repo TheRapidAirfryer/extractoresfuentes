@@ -98,7 +98,7 @@ p { margin: 0 0 1em; }
   position: relative; overflow: hidden; color: #fff;
   background:
     linear-gradient(110deg, rgba(15,31,74,.96) 0%, rgba(15,31,74,.86) 45%, rgba(15,31,74,.35) 100%),
-    var(--hero-img, none) center/cover no-repeat,
+    var(--hero-img, none) right center/cover no-repeat,
     var(--azul-900);
 }
 .hero .container { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; padding: clamp(64px, 9vw, 120px) 0; }
