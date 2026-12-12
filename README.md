@@ -16,6 +16,19 @@ Sitio estático (HTML + CSS + JavaScript), sin dependencias ni paso de compilaci
 
 Los datos de productos, teléfonos y textos compartidos están en `assets/app.js`; los estilos en `assets/styles.css`.
 
+## Ver el sitio en local
+
+Requisitos: [Node.js](https://nodejs.org) 18 o más reciente (incluye npm) y [Git](https://git-scm.com).
+
+```cmd
+git clone https://github.com/TheRapidAirfryer/extractoresfuentes.git
+cd extractoresfuentes
+npm install
+npm run dev
+```
+
+Abre http://localhost:3000 en el navegador. Para detener el servidor, presiona `Ctrl + C` en la consola.
+
 ## Publicar en Vercel
 
 1. Entra a [vercel.com/new](https://vercel.com/new) e importa este repositorio.
