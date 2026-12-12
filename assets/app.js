@@ -11,7 +11,7 @@ const SITE = {
   horario: "Lunes a viernes 8:00 a.m. – 5:00 p.m. · Sábado 8:00 a.m. – 12:00 m.",
   logo: "https://extractoresfuentes.com/wp-content/uploads/2021/11/20211104-Logo-Extractores-Fuentes-350.png",
   facebook: "https://www.facebook.com/fabricadeextractoresfuentes",
-  instagram: "", // pendiente: enlace de Instagram
+  instagram: "https://www.instagram.com/fabricadeextractoresfuentes/",
   tiktok: "", // pendiente: enlace de TikTok
 };
 
