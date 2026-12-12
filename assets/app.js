@@ -73,7 +73,6 @@ function renderHeader() {
     .map(([href, label, key]) => `<a href="${href}"${key === current ? ' aria-current="page"' : ""}>${label}</a>`)
     .join("");
   document.getElementById("site-header").innerHTML = `
-    <div class="proto-bar">Propuesta de diseño · prototipo para revisión del cliente</div>
     <div class="topbar"><div class="container">
       <span>${SITE.horario}</span>
       <span><a href="mailto:${SITE.email}">${SITE.email}</a> · Planta: ${SITE.telOficina}</span>
