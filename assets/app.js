@@ -11,7 +11,8 @@ const SITE = {
   horario: "Lunes a viernes 8:00 a.m. – 5:00 p.m. · Sábado 8:00 a.m. – 12:00 m.",
   logo: "https://extractoresfuentes.com/wp-content/uploads/2021/11/20211104-Logo-Extractores-Fuentes-350.png",
   facebook: "https://www.facebook.com/fabricadeextractoresfuentes",
-  youtube: "https://www.youtube.com/channel/UCT7_d94xCdsshQwlK97o2Qw",
+  instagram: "", // pendiente: enlace de Instagram
+  tiktok: "", // pendiente: enlace de TikTok
 };
 
 const IMG = (p) => `https://extractoresfuentes.com/wp-content/uploads/${p}`;
@@ -118,7 +119,7 @@ function renderFooter() {
           <li>Planta: ${SITE.telOficina}</li>
           <li><a href="mailto:${SITE.email}">${SITE.email}</a></li>
           <li>${SITE.direccion}</li>
-          <li><a href="${SITE.facebook}" rel="noopener" target="_blank">Facebook</a> · <a href="${SITE.youtube}" rel="noopener" target="_blank">YouTube</a></li>
+          <li>${[["Facebook", SITE.facebook], ["Instagram", SITE.instagram], ["TikTok", SITE.tiktok]].filter(([, u]) => u).map(([n, u]) => `<a href="${u}" rel="noopener" target="_blank">${n}</a>`).join(" · ")}</li>
         </ul></div>
       </div>
       <div class="footer-bottom">
