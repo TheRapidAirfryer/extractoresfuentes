@@ -12,7 +12,7 @@ const SITE = {
   logo: "https://extractoresfuentes.com/wp-content/uploads/2021/11/20211104-Logo-Extractores-Fuentes-350.png",
   facebook: "https://www.facebook.com/fabricadeextractoresfuentes",
   instagram: "https://www.instagram.com/fabricadeextractoresfuentes/",
-  tiktok: "", // pendiente: enlace de TikTok
+  tiktok: "https://www.tiktok.com/@extractoresfuentes",
 };
 
 const IMG = (p) => `https://extractoresfuentes.com/wp-content/uploads/${p}`;
